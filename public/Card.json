@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Starter CV Builder",
+    "description": "Basic resume builder for freshers with simple templates.",
+    "price": 0,
+    "period": "one-time",
+    "tag": "new",
+    "tagType": "new",
+    "features": ["5+ templates", "Basic editing", "Download PDF"],
+    "icon": "file-text",
+    "image": "https://via.placeholder.com/300x200?text=Starter+CV"
+  },
+  {
+    "id": 2,
+    "name": "Pro CV Builder",
+    "description": "Advanced resume builder with ATS optimization.",
+    "price": 9.99,
+    "period": "monthly",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": ["100+ templates", "ATS optimization", "Export to PDF", "Cover letter builder"],
+    "icon": "award",
+    "image": "https://via.placeholder.com/300x200?text=Pro+CV"
+  },
+  {
+    "id": 3,
+    "name": "Career Boost Plan",
+    "description": "Full package including CV, cover letter, and portfolio tools.",
+    "price": 19.99,
+    "period": "monthly",
+    "tag": "best seller",
+    "tagType": "best seller",
+    "features": ["Portfolio builder", "Custom domain", "Priority support"],
+    "icon": "briefcase",
+    "image": "https://via.placeholder.com/300x200?text=Career+Boost"
+  },
+  {
+    "id": 4,
+    "name": "Portfolio Website Builder",
+    "description": "Create a personal portfolio website easily.",
+    "price": 49.99,
+    "period": "yearly",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": ["Drag & drop builder", "SEO optimization", "Custom domain"],
+    "icon": "globe",
+    "image": "https://via.placeholder.com/300x200?text=Portfolio+Builder"
+  },
+  {
+    "id": 5,
+    "name": "Interview Prep Kit",
+    "description": "Prepare for interviews with questions and mock tests.",
+    "price": 14.99,
+    "period": "one-time",
+    "tag": "new",
+    "tagType": "new",
+    "features": ["Mock interviews", "Common Q&A", "Video tips"],
+    "icon": "video",
+    "image": "https://via.placeholder.com/300x200?text=Interview+Prep"
+  },
+  {
+    "id": 6,
+    "name": "LinkedIn Optimization Tool",
+    "description": "Improve your LinkedIn profile visibility.",
+    "price": 7.99,
+    "period": "monthly",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": ["Profile analysis", "Keyword suggestions", "Headline generator"],
+    "icon": "linkedin",
+    "image": "https://via.placeholder.com/300x200?text=LinkedIn+Tool"
+  },
+  {
+    "id": 7,
+    "name": "Job Tracker",
+    "description": "Track job applications and deadlines efficiently.",
+    "price": 4.99,
+    "period": "monthly",
+    "tag": "best seller",
+    "tagType": "best seller",
+    "features": ["Application tracking", "Deadline alerts", "Notes section"],
+    "icon": "check-circle",
+    "image": "https://via.placeholder.com/300x200?text=Job+Tracker"
+  },
+  {
+    "id": 8,
+    "name": "Premium Bundle",
+    "description": "All-in-one package for career growth.",
+    "price": 99.99,
+    "period": "yearly",
+    "tag": "best seller",
+    "tagType": "best seller",
+    "features": ["All tools included", "Priority support", "Unlimited exports"],
+    "icon": "star",
+    "image": "https://via.placeholder.com/300x200?text=Premium+Bundle"
+  }
+]
