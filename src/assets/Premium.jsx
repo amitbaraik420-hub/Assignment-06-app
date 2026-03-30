@@ -20,9 +20,11 @@ const Premium = ({ carts , setcarts}) => {
         <div >
             <h1></h1>
             {  carts.length === 0 ? (<h1 className='text-2xl font-bold text-center mt-10 text-gray-400'>Your Cart is Empty</h1> ):
-               (carts.map(item => <div key={item.id}>
-                    <div className='flex justify-between p-3 border-2 border-purple-500 rounded-2xl m-4'>
-                    <div className='flex gap-3'>
+                 
+               (  
+                carts.map(item => <div key={item.id}>
+                     <div className='flex justify-between p-3 border-2 border-purple-500 rounded-2xl m-4 items-center'>
+                    <div className='flex gap-3 items-center'>
                         <img src={item.image} alt={item.name} />
                          <p>{item.name}</p>
                     </div>

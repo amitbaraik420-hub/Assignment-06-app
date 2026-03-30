@@ -13,7 +13,7 @@ software—all in one place. Start creating faster today.
 
 Explore Products
 </h2> 
-            <div className='flex gap-4 my-[20px]'>
+            <div className='flex gap-4 my-[20px] content'>
                  <button className="btn bg-purple-400 hover:bg-purple-600 text-white rounded-full">Explore Products</button>
             <button className="btn bg-transparent border border-purple-400 text-purple-400 hover:bg-purple-400 hover:text-white rounded-full">Watch Demo</button>
             </div>

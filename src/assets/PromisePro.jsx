@@ -13,7 +13,7 @@ const PromisePro = ({ Prop, carts, setcarts }) => {
     return (
          <div className='border-2 border-purple-400 rounded-lg p-4 m-4'>
             <div className='flex justify-between items-center'>
-             <img src={Prop.image} alt={Prop.name} />
+             <img className='w-16 h-16' src={Prop.image} alt={Prop.name} />
                 <button className='btn rounded-full'>{Prop.icon}</button>
             </div>
            
